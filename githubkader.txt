@@ -1,0 +1,4 @@
+nama        : aina
+hobi        : tidur
+rumah       : rumahku
+no.telepon  : 085100560677
