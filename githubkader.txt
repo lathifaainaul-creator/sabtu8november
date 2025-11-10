@@ -1,5 +1,5 @@
 nama        : aina
-hobi        : tidur
+hobi        : -
 rumah       : rumahku
 no.telepon  : 085100560677
 apalagi     : gatau
